@@ -1,0 +1,17 @@
+task,num_models,total_downloads,total_likes
+image-classification,30,261669038,2479
+text-generation,30,127140028,38767
+automatic-speech-recognition,30,58019885,16244
+text-classification,30,43923708,9528
+object-detection,30,35649894,2732
+image-to-text,30,28949915,13020
+text-to-image,30,18842526,56691
+translation,30,15965353,5110
+token-classification,30,15257984,1936
+text-to-speech,30,13129571,22303
+image-segmentation,29,9050409,4831
+summarization,26,4831888,3863
+audio-classification,30,3997724,1630
+question-answering,30,2262268,2016
+robotics,29,131427,1244
+reinforcement-learning,30,111608,1876
